@@ -13,6 +13,7 @@ export default function WorkCard({
 }) {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const [open, setOpen] = useState(false);
+  const pressedBackdrop = useRef(false);
 
   useEffect(() => {
     const dialog = dialogRef.current;
@@ -33,7 +34,8 @@ export default function WorkCard({
   };
 
   const onDialogClick = (e: MouseEvent<HTMLDialogElement>) => {
-    if (e.target === dialogRef.current) setOpen(false);
+    // Close only if the press also started on the backdrop.
+    if (e.target === dialogRef.current && pressedBackdrop.current) setOpen(false);
   };
 
   return (
@@ -50,6 +52,7 @@ export default function WorkCard({
         <dialog
             ref={dialogRef}
             aria-label={name}
+            onMouseDown={(e) => { pressedBackdrop.current = e.target === dialogRef.current; }}
             onClick={onDialogClick}
             onClose={() => setOpen(false)}
             className="p-0 m-auto w-[min(72rem,95vw)] max-h-[90vh] bg-white border-2 border-black shadow-md backdrop:bg-black/70"
