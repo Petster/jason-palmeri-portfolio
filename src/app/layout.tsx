@@ -20,7 +20,6 @@ export const metadata: Metadata = {
     url: 'https://portfolio.petstergaming.com',
     images: ['https://media.discordapp.net/attachments/903828993629896719/903829362644770876/ogimage.jpg?width=733&height=595']
   },
-  icons: ['../images/logoBright.png'],
   keywords: 'Petster, Petstergaming, PetsterGaming, Petster12, HTML, CSS, JavaScript, PHP, JQuery, Portfolio, Jason Palmeri, Jason, Palmeri, Guavus, Nashua Community College, Graduate, Associates Degree, Associtates, Web Development Application, Web Development, Website Developer, Web Developer, Fiverr, Work, Looking for Work, Front-End Developer, Back-End Developer, Front-End Web Developer, Back-End Web Developer, Gaming, Games, Gamer, LinkedIn, Linkedin, Junior Web Developer, Customer Success'
 }
 
