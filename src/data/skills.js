@@ -1,19 +1,21 @@
+import { faDocker, faGithub, faDigitalOcean } from '@fortawesome/free-brands-svg-icons'
+import { faDiagramProject, faCode, faVial, faCloud } from '@fortawesome/free-solid-svg-icons'
 import {
   faHtml5,
   faCss3,
   faJs,
   faPhp,
   faBuffer,
-  faAws,
-  faBootstrap,
-  faUikit,
+  
+  
+  
   faNodeJs, faSquarespace, faWordpress
 } from '@fortawesome/free-brands-svg-icons'
   import {
     faVideo,
     faMicrophone,
     faPencilRuler,
-    faGamepad,
+    
     faRobot,
     faDatabase,
     faServer
@@ -22,6 +24,23 @@ import {
 
   export const skillsList = {
       "Programming Languages": [
+        {
+          "type": "Web",
+          "name": "Java",
+          "icon": faJava,
+          "link": "",
+        },
+        {
+          "type": "Web",
+          "name": "React",
+          "icon": faReact,
+          "link": "",
+        },
+        {
+          "type": "Web",
+          "name": "JavaScript",
+          "icon": faJs,
+        },
         {
           "type": "Web",
           "name": "HTML",
@@ -34,25 +53,9 @@ import {
         },
         {
           "type": "Web",
-          "name": "JavaScript",
-          "icon": faJs,
-        },
-        {
-          "type": "Web",
-          "name": "React",
-          "icon": faReact,
+          "name": "Node.js",
+          "icon": faNodeJs,
           "link": "",
-        },
-        {
-          "type": "Web",
-          "name": "Java",
-          "icon": faJava,
-          "link": "",
-        },
-        {
-          "type": "Web",
-          "name": "MySQL",
-          "icon": faBuffer,
         },
         {
           "type": "Web",
@@ -61,9 +64,8 @@ import {
         },
         {
           "type": "Web",
-          "name": "Node.js",
-          "icon": faNodeJs,
-          "link": "",
+          "name": "MySQL",
+          "icon": faBuffer,
         },
         {
           "type": "Programming",
@@ -91,11 +93,6 @@ import {
         },
         {
           "type": "Programming",
-          "name": "AWS",
-          "icon": faAws,
-        },
-        {
-          "type": "Programming",
           "name": "Squarespace",
           "icon": faSquarespace,
           "link": "",
@@ -108,27 +105,54 @@ import {
         },
         {
           "type": "Programming",
-          "name": "GML",
-          "icon": faGamepad,
-          "link": "",
-        },
-        {
-          "type": "Programming",
           "name": "Git",
           "icon": faGitAlt,
           "link": "",
         },
         {
           "type": "Programming",
-          "name": "Bootstrap",
-          "icon": faBootstrap,
-          "link": "",
+          "name": "Claude Code",
+          "icon": faRobot,
         },
         {
           "type": "Programming",
-          "name": "UIKit",
-          "icon": faUikit,
-          "link": "",
+          "name": "Agentic AI Workflows",
+          "icon": faDiagramProject,
+        },
+        {
+          "type": "Programming",
+          "name": "Next.js",
+          "icon": faReact,
+        },
+        {
+          "type": "Programming",
+          "name": "TypeScript",
+          "icon": faCode,
+        },
+        {
+          "type": "Programming",
+          "name": "Docker",
+          "icon": faDocker,
+        },
+        {
+          "type": "Programming",
+          "name": "GitHub Actions",
+          "icon": faGithub,
+        },
+        {
+          "type": "Programming",
+          "name": "Jest",
+          "icon": faVial,
+        },
+        {
+          "type": "Programming",
+          "name": "Vercel",
+          "icon": faCloud,
+        },
+        {
+          "type": "Programming",
+          "name": "DigitalOcean",
+          "icon": faDigitalOcean,
         },
       ],
       "Graphic Design/Video Editing": [
