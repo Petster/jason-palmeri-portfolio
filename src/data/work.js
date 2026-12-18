@@ -137,10 +137,9 @@ export const profWork = [
     },
     {
         "title": "Artists Talk on Art NYC",
-        "desc": `I manage Artists Talk on Art's event page and helped to create custom components for their SquareSpace website during their 50th anniversary.
-        <br/>
-        <br/>
-        I also helped them to integrate their Constant Contact forms into the site to streamline their email marketing
+        "desc": `I volunteered with Artists Talk on Art, where I managed their event page and helped to create custom components for their SquareSpace website during their 50th anniversary. I also helped them integrate their Constant Contact forms into the site to streamline their email marketing.
+        <br/><br/>
+        I had a great time working with them over the years, and I am grateful to have been part of what they do.
         `,
         "img_url": atoa,
         "url": "https://www.artiststalkonart.org/"
