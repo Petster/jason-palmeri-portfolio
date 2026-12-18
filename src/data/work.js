@@ -110,7 +110,7 @@ export const profWork = [
         "title": "Profit.tf",
         "desc": `Designed and built a web app for Team Fortress 2 traders to track their inventory and profits. Users sign in through Steam and scan their inventory, and the app picks up each item's details automatically, then tracks what was paid, what it sold for and the profit over time in keys, refined metal or USD.
         <br/><br/>
-        Built with Next.js, React and MongoDB, with AI-assisted development using Claude Code. GitHub Actions runs the tests and build on pull requests and handles releases, including a database backup before each deploy, backed by an automated Jest suite of over 8,500 tests.
+        Built with Next.js, React and MongoDB, with AI-assisted development using Claude Code. GitHub Actions runs the tests and build on pull requests and handles releases, including a database backup before each deploy, backed by an automated Jest test suite.
         `,
         "img_url": profittf,
         "url": "https://profit.tf/"
